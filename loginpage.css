@@ -1,0 +1,16 @@
+body{
+    background-image: url(loginimage.jpeg);
+    background-size: 1280px 588px;
+}
+form{
+    margin-left: 400px;
+}
+input{
+    border:none;
+    background: none;
+    outline:none;
+    border-bottom-style: solid;
+    border-bottom-color: white;
+    border-radius: 0%;
+    color: white;
+}
